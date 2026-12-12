@@ -25,7 +25,7 @@ AI-friendly without needing AI.
 
 <img src="https://raw.githubusercontent.com/oberiworks-open/rite/main/pages/screenshots/board.png" alt="The board: a running sprint beside the backlog, todo, doing and done" width="720">
 
-## KeepSecretsSafe
+## keep-secrets-safe
 
 `kss` keeps secrets, codes and notes in one encrypted store on your own
 machine, opened with a passphrase and a key file. For Linux.
